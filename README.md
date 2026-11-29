@@ -1,8 +1,8 @@
-# 4-Bit Up/Down Counter in SystemVerilog
+# 4-Bit Up/Down Counter
 
 Trace a four-bit register through up, down, hold and synchronous reset.
 
-[Open the interactive demo](https://thinh-2149.github.io/systemverilog-up-down-counter/) · [View verification runs](https://github.com/Thinh-2149/systemverilog-up-down-counter/actions)
+[Open the interactive demo](https://thinh-2149.github.io/4-bit-up-down-counter/) · [View verification runs](https://github.com/Thinh-2149/4-bit-up-down-counter/actions)
 
 ## Circuit behavior
 
